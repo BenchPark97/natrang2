@@ -1,0 +1,1172 @@
+{
+  "generated_from": "나트랑 계획.xlsx",
+  "sheets": [
+    "그린"
+  ],
+  "main_sheet": "그린",
+  "days": [
+    {
+      "day": 1,
+      "label": "Day 1",
+      "items": [
+        {
+          "title": "여행기간",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "여행기간",
+            "Unnamed: 1": "2024년 10월 9일(수) ~ 10월 13일(일)  3박 5일",
+            "Unnamed: 2": "",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "알아둘것",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "알아둘것",
+            "Unnamed: 1": "환율에 따라 조금씩 달라지지만 베트남 돈에서 0을 뺀 뒤, 2로 나누면 한국돈이라고 계산! (ex. 200,000동 = 10,000원)",
+            "Unnamed: 2": "",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "공통\n준비물",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "공통\n준비물",
+            "Unnamed: 1": "필수품",
+            "Unnamed: 2": "여권, 여권사본, 항공권, 한국돈(5만원권)",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "공항 시간",
+            "Unnamed: 6": "인천공항(ICN) - 깜란공항(CXR)",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "옷",
+            "Unnamed: 2": "흰 셔츠, 흰바지, 여벌옷, 잠옷, 래시가드, 아쿠아슈즈, 수영바지 등",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "24년 10월 9일 19:25 ~ 24년 10월 9일 23:10",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "세면도구/화장품",
+            "Unnamed: 2": "치약, 칫솔, 폼클렌징, 면도기, 썬크림(워터푸르프), 여행용 토너/로션, 비치타월",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "깜란공항(CXR) - 인천공항(ICN)",
+            "Unnamed: 7": ""
+          }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "label": "Day 2",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "기타",
+            "Unnamed: 2": "샤워기 필터, 동지갑, 방수팩",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "24년 10월 13일 00:25 ~ 24년 10월 13일 07:30",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "사전준비",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "사전준비",
+            "Unnamed: 1": "항목",
+            "Unnamed: 2": "가격(원)",
+            "Unnamed: 3": "비고",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "항공권",
+            "Unnamed: 2": "1388000",
+            "Unnamed: 3": "티웨이항공 157편(TW157)_마이리얼트립\n티웨이항공 158편(TW158편)_마이리얼트립\n인당 347,000원",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "숙소",
+            "Unnamed: 2": "315346",
+            "Unnamed: 3": "아트 네스트 호텔 나트랑(Art Nest Nha Trang)_마이리얼트립\n3박 숙소 동일(커넥팅 룸/2개)\n1박당 105,115원",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "label": "Day 3",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "달랏투어",
+            "Unnamed: 2": "40000",
+            "Unnamed: 3": "달랏투어(2일차) 예약금 결재(인당 1만원)_다낭보물창고\n잔금 지불해야함\n(308달러 현장 지불 필요)",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "해적호핑투어",
+            "Unnamed: 2": "182000",
+            "Unnamed: 3": "(후기 약속 1+1 프로모션)-와그&베나자\n인당 91,000원 * 2명(+2명 프로모션)",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "판랑투어",
+            "Unnamed: 2": "100576",
+            "Unnamed: 3": "(후기 약속 1+1 프로모션)-와그&베나자\n인당 50,288원 * 2명(+2명 프로모션)",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "공항 픽업",
+            "Unnamed: 2": "0",
+            "Unnamed: 3": "브이스파 마사지(4인 90분 이상 옵션)\n무료",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "공항 샌딩",
+            "Unnamed: 2": "0",
+            "Unnamed: 3": "브이스파 마사지(4인 90분 이상 옵션)\n무료",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "유심",
+            "Unnamed: 2": "30000",
+            "Unnamed: 3": "인당 7,500원 와이파이도시락 usim예약\n예약조회가 안되서 1대1 문의 넣어놓은 상황\n카톡에는 예약된걸로 뜨는데 인터넷 기준으로 안보임",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "label": "Day 4",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "여행자 보험",
+            "Unnamed: 2": "25550",
+            "Unnamed: 3": "삼성화재보험(토글보험서비스 대리)\n나 : 4,320원 동생 : 4,310원 아빠 8,460원 엄마 8,460원",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "여행용품",
+            "Unnamed: 2": "87844",
+            "Unnamed: 3": "비치타월, 넥팬, 캐리어정리함, 수영반바지, 보조베터리, 캐리어, 아쿠아슈즈 등",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "마사지(브이스파)",
+            "Unnamed: 2": "0",
+            "Unnamed: 3": "예약만 한상태로 현지에서 결재 필요\n630,000동 * 4명 지불필요",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "환전",
+            "Unnamed: 2": "0",
+            "Unnamed: 3": "미정",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "총합",
+            "Unnamed: 2": "2169316",
+            "Unnamed: 3": "총합",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "label": "Day 5",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "날짜",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "날짜",
+            "Unnamed: 1": "시간",
+            "Unnamed: 2": "일정(장소)",
+            "Unnamed: 3": "체크사항",
+            "Unnamed: 4": "베트남 돈",
+            "Unnamed: 5": "비용",
+            "Unnamed: 6": "",
+            "Unnamed: 7": "비고"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "$",
+            "Unnamed: 6": "원화",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "1일차\n10월 9일",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "1일차\n10월 9일",
+            "Unnamed: 1": "19:25:00",
+            "Unnamed: 2": "인천공항 제1여객터미널",
+            "Unnamed: 3": "출발",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "23:10:00",
+            "Unnamed: 2": "나트랑(깜란) 제2여객터미널",
+            "Unnamed: 3": "도착(출구로 나와서 3번기둥 보면 푯말 들고 있는 기사 있음 V스파 표시)",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "12:00 AM~01:00 AM",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "체크인(여권 맡겨야됨/ 사본 필수로 개인지참) 후 취침",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "label": "Day 6",
+      "items": [
+        {
+          "title": "2일차\n10월 10일",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "2일차\n10월 10일",
+            "Unnamed: 1": "07:00:00",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "기상",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "308",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "가이드에게 지급(팁 포함)"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "7:10 AM ~ 8:00 AM",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "조식 및 투어준비",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "08:00 AM ~ 22:30PM",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "픽업(달랏 1일투어)",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "린푸억 사원",
+            "Unnamed: 3": "나트랑의 독특한 불교사원, 유리와 도자기로 장식된 유적지 달랏 필수",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "점심식사(현지식)",
+            "Unnamed: 3": "현지식 뭐먹는지 안정해짐, 가이드가 맛집 데려다줌(투어에 포함 돈X)",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "바오다이 궁전",
+            "Unnamed: 3": "베트남 마지막 황제의 여름 궁전",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "label": "Day 7",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "크레이지 하우스 탐방",
+            "Unnamed: 3": "달랏의 명물, 독창적이고 기이한 건축물로 최고의 포토 스팟",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "달랏 기차역",
+            "Unnamed: 3": "프랑스 식민지 시대의 분위기 고풍스러운 기차 포토 스팟",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "로컬 카페",
+            "Unnamed: 3": "투어에 포함 돈X",
+            "Unnamed: 4": "",
+            "Unnamed: 5": "",
+            "Unnamed: 6": "",
+            "Unnamed: 7": ""
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "달랏 야시장",
+            "Unnamed: 3": "쇼핑과 길거리 음식(투어에 포함X 돈O)",
+            "Unnamed: 4": "미정",
+            "Unnamed: 5": "미정",
+            "Unnamed: 6": "미정",
+            "Unnamed: 7": "현지 지불 필요"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "23:30 PM",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "숙소 도착 및 취침",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "3일차\n10월 11일",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "3일차\n10월 11일",
+            "Unnamed: 1": "07:00:00",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "기상",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "label": "Day 8",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "7:10 AM ~ 8:00 AM",
+            "Unnamed: 2": "아트네스트호텔 or 나트랑비치",
+            "Unnamed: 3": "수영 및 해변 산책",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "08:10 AM ~ 9:30AM",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "조식 및 투어준비",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "09:30:00",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "픽업(해적호핑투어)",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "9:30 AM ~ 16:00PM",
+            "Unnamed: 2": "전용 대기장소",
+            "Unnamed: 3": "안전서약서 작성 및 짐보관",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "선착장",
+            "Unnamed: 3": "스피드 보트로 이동 - 전용 해적선 탑승",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "해적 스노클링",
+            "Unnamed: 3": "스노클링 고글, 구명조끼, 튜브, 패들보트, 낚시대 제공",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "label": "Day 9",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "간식타임",
+            "Unnamed: 3": "해물라면, 삼각김밥, 과일 간식제공 / 맥주&콜라 무한리필",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "해적 파티타임",
+            "Unnamed: 3": "선원들 파티타임이나 참여 안해도 됨(물놀이나 낚시 자유)",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "점심식사",
+            "Unnamed: 3": "치맥타임",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "미니비치 섬",
+            "Unnamed: 3": "베트남의 나폴리 미니비치, 나트랑내 가장 아름다운 섬으로 \n스노클링, 패러쉐일링 등 액티비티 타임",
+            "Unnamed: 4": "미정",
+            "Unnamed: 5": "미정",
+            "Unnamed: 6": "미정",
+            "Unnamed: 7": "현지 지불 필요"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "16:00 PM ~ 18:00 PM",
+            "Unnamed: 2": "담시장",
+            "Unnamed: 3": "기념품 및 짝뚱 구경하기(캐리어, 나이키, 스투시 등 가격 매우 저렴)",
+            "Unnamed: 4": "미정",
+            "Unnamed: 5": "미정",
+            "Unnamed: 6": "미정",
+            "Unnamed: 7": "현지 지불 필요"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "18:00 PM ~ 19:00 PM",
+            "Unnamed: 2": "롯데마트",
+            "Unnamed: 3": "담시장 일찍 종료되면 롯데마트까지 구경(나트랑 최대의 대형마트), 필수아님",
+            "Unnamed: 4": "미정",
+            "Unnamed: 5": "미정",
+            "Unnamed: 6": "미정",
+            "Unnamed: 7": "현지 지불 필요"
+          }
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "label": "Day 10",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "19:30:00 PM",
+            "Unnamed: 2": "응온갤러리(시타딘 나트랑 호텔)",
+            "Unnamed: 3": "랍스타 1인 1마리 제공, 해산물 무한리필(오징어, 회, 가리비 등 수많은 해산물)",
+            "Unnamed: 4": "미정",
+            "Unnamed: 5": "미정",
+            "Unnamed: 6": "미정",
+            "Unnamed: 7": "아직 예약 안함"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "20:30 PM ~ 22:00 PM",
+            "Unnamed: 2": "나트랑 야시장",
+            "Unnamed: 3": "기념품 및 짝퉁 구경 / 맥주 한잔과 야식 / 이발관 가고싶으면 예약",
+            "Unnamed: 4": "미정",
+            "Unnamed: 5": "미정",
+            "Unnamed: 6": "미정",
+            "Unnamed: 7": "현지 지불 필요"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "22:30 PM",
+            "Unnamed: 2": "아트네스트 호텔",
+            "Unnamed: 3": "숙소 도착 및 취침",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "4일차\n10월 12일",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "4일차\n10월 12일",
+            "Unnamed: 1": "07:00:00",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "기상",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "7:10 AM ~ 8:00 AM",
+            "Unnamed: 2": "아트네스트호텔 or 나트랑비치",
+            "Unnamed: 3": "수영 및 해변 산책",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "08:10 AM ~ 9:00AM",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "조식 및 투어준비",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "label": "Day 11",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "09:00 AM ~ 18:00 PM",
+            "Unnamed: 2": "아트네스트호텔",
+            "Unnamed: 3": "체크아웃(모든 짐 다 챙겨서 나오기) 후 픽업",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "포도밭 체험",
+            "Unnamed: 3": "원래 15분 정도 포도밭 일정이 있으나 10월에는 운영 안하기에 패스",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "점식식사(포시즌)",
+            "Unnamed: 3": "점심은 투어에 포함되어 있지않음, 포시즌 식당에서 현지식 시켜야함",
+            "Unnamed: 4": "미정",
+            "Unnamed: 5": "미정",
+            "Unnamed: 6": "미정",
+            "Unnamed: 7": "현지 지불 필요"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "판랑 사막",
+            "Unnamed: 3": "사막 지프차 투어, 여기서 인생샷 건지려면 흰옷 흰바지 필수\n모래가 많으므로 선글라스 필수, 가급적 운동화는 안됨(모래 엄청남)",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "양떼 목장",
+            "Unnamed: 3": "나트랑 복귀전 마지막 일정",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "18:00 PM ~ 19:00 PM",
+            "Unnamed: 2": "저녁식사",
+            "Unnamed: 3": "브이스파 근처에서 간단한 저녁식사 찾아서 해결 (반미, 쌀국수 같은..)",
+            "Unnamed: 4": "미정",
+            "Unnamed: 5": "미정",
+            "Unnamed: 6": "미정",
+            "Unnamed: 7": "현지 지불 필요"
+          }
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "label": "Day 12",
+      "items": [
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "19:10 PM ~ 21:00 PM",
+            "Unnamed: 2": "브이스파",
+            "Unnamed: 3": "마사지 90분 타임(아로마/건식 선택가능), 이거 예약으로 무료 공항 픽업/샌딩\n인당 630,000동 지불 필요",
+            "Unnamed: 4": "2520000",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사장님에게 지급 필요"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "22:00 PM",
+            "Unnamed: 2": "나트랑(깜란) 제2여객터미널",
+            "Unnamed: 3": "공항 도착(한국갈 준비)",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "5일차\n10월 13일",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "5일차\n10월 13일",
+            "Unnamed: 1": "00:25:00",
+            "Unnamed: 2": "나트랑(깜란) 제2여객터미널",
+            "Unnamed: 3": "한국으로 출발",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "일정",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "",
+            "Unnamed: 1": "07:30:00",
+            "Unnamed: 2": "인천공항 제1여객터미널",
+            "Unnamed: 3": "한국 도착",
+            "Unnamed: 4": "0",
+            "Unnamed: 5": "0",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": "사전결재 완료"
+          }
+        },
+        {
+          "title": "총합",
+          "place": "",
+          "note": "",
+          "raw": {
+            "나트랑 가족여행 일정표": "총합",
+            "Unnamed: 1": "",
+            "Unnamed: 2": "",
+            "Unnamed: 3": "",
+            "Unnamed: 4": "2520000",
+            "Unnamed: 5": "308",
+            "Unnamed: 6": "0",
+            "Unnamed: 7": ""
+          }
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "title": "픽업/이동",
+      "tip": "투어 픽업은 오전 출발이 많아요. 프런트에서 10분 전 대기 추천 (PDF 5~6p)."
+    },
+    {
+      "title": "달랏 코스",
+      "tip": "린프억 사원, 바오다이 궁전, 크레이지 하우스, 다딴라 폭포 동선 추천 (PDF 6~11p)."
+    },
+    {
+      "title": "야시장",
+      "tip": "달랏/나트랑 야시장은 현금 소액/소지품 주의 (PDF 12, 25p)."
+    },
+    {
+      "title": "섬 투어",
+      "tip": "스노클링·튜브·낚시 포함, 파티 타임 있음 (PDF 17~20p)."
+    },
+    {
+      "title": "판랑 사막 지프",
+      "tip": "자외선 강함, 선크림/모자/물 필수 (PDF 31p)."
+    },
+    {
+      "title": "스파 후 공항",
+      "tip": "저녁 스파 후 바로 공항 이동 가능 (PDF 34~35p)."
+    }
+  ]
+}
